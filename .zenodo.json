@@ -1,0 +1,20 @@
+{
+ "title": "Lunchtime toothbrushing across Korean districts: analysis code",
+ "upload_type": "software",
+ "creators": [
+  {
+   "name": "Kim, Seongdae",
+   "affiliation": "Hongik University",
+   "orcid": "0000-0002-1525-0091"
+  }
+ ],
+ "license": "MIT",
+ "version": "1.0.0",
+ "keywords": [
+  "toothbrushing",
+  "small-area estimation",
+  "Fay-Herriot",
+  "INLA",
+  "Korea"
+ ]
+}
